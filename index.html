@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Grove</title>
+<meta name="description" content="Grove is an offline budgeting app. Your data never leaves your phone.">
+<style>
+  /* No network fonts. System stack only, so the page renders instantly and
+     loads nothing from anywhere — same promise the policy itself makes. */
+  :root {
+    --bg: #ffffff;
+    --ink: #14161a;
+    --muted: #5c626b;
+    --rule: #e4e6ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0f12;
+      --ink: #f2f3f5;
+      --muted: #9aa0a8;
+      --rule: #24262b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 56px 22px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 6px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 40px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p { margin: 0 0 14px; }
+  .lede { font-size: 18px; line-height: 1.55; }
+  a { color: var(--ink); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy Policy — Grove</h1>
+  <p class="updated">Last updated: 28 August 2026</p>
+
+  <h2>The short version</h2>
+  <p class="lede">Your money data is nobody's business but yours. Grove is built fully
+  offline — what you enter never leaves your phone unless you export it yourself.</p>
+
+  <h2>Data storage</h2>
+  <p>Everything you enter — expenses, budgets, tags, payment modes, your name and avatar
+  choice — is stored in a database on your device only. There is no server, no account
+  system, and no cloud sync. We do not collect, receive, transmit, or store any of your
+  data. We could not, because there is nowhere for it to go.</p>
+
+  <h2>Tracking and analytics</h2>
+  <p>Grove contains no analytics, no advertising, no crash reporting, and no third-party
+  SDK that transmits data.</p>
+
+  <h2>Network access</h2>
+  <p>Grove makes no network requests. Android lists "full network access" among the app's
+  permissions because the framework Grove is built with declares it by default, not
+  because the app uses it.</p>
+
+  <h2>Data that leaves the app</h2>
+  <p>Only what you export yourself. Exporting a CSV or a backup creates a file, and where
+  that file goes from there is entirely your choice, made through your phone's own share
+  sheet.</p>
+
+  <h2>Data deletion</h2>
+  <p>Uninstalling Grove deletes its database. You can also erase everything from inside
+  the app — Settings → Data → Delete all data — which removes your profile, budget, tags,
+  payment modes and every transaction, and returns the app to setup. Nothing is kept
+  anywhere else, so there is no copy for us to delete and none for us to hand back.</p>
+
+  <h2>Permissions</h2>
+  <p>Grove requests no access to your contacts, location, camera or microphone.</p>
+  <p>If you turn on the app lock, Grove asks your phone to verify your fingerprint or
+  face. That check happens entirely on the device, through Android's own biometric system.
+  Grove never sees or stores your biometric data.</p>
+  <p>File access is only invoked through the system picker or share sheet, at the moment
+  you export or import.</p>
+
+  <h2>Children</h2>
+  <p>Grove does not collect personal data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version ships inside the app — Settings → Privacy
+  — and at this URL.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:builtbyfiend@gmail.com">builtbyfiend@gmail.com</a></p>
+
+  <footer>Grove · com.grovebuiltbyfiend.budget</footer>
+
+</main>
+</body>
+</html>
